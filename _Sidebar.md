@@ -1,3 +1,3 @@
 * [[Home|]]
 * [[Java Classes|Java-classes]]
-   * [[Cache Database DataSet|CacheDbDataSet]]
+   * [[Cache Database DataSet|Cache-Database-DataSet]]
